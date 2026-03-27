@@ -1,0 +1,54 @@
+name: voice_caller
+description: Auto-dial voice broadcaster for personal use
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  google_fonts: ^6.1.0
+  flutter_animate: ^4.3.0
+
+  # Database
+  sqflite: ^2.3.0
+  path: ^1.9.0
+
+  # Permissions
+  permission_handler: ^11.1.0
+
+  # Contacts
+  flutter_contacts: ^1.1.7+1
+
+  # Audio recording & playback
+  record: ^5.1.0
+  audioplayers: ^6.0.0
+
+  # Phone calls
+  url_launcher: ^6.2.1
+
+  # File handling & sharing
+  path_provider: ^2.1.1
+  share_plus: ^7.2.1
+
+  # Excel export
+  excel: ^4.0.2
+
+  # Storage
+  shared_preferences: ^2.2.2
+
+  # Utils
+  intl: ^0.19.0
+  uuid: ^4.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
